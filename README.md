@@ -35,4 +35,4 @@ but remeber to write in ```hosts``` file the configuration of the app like ```<i
 
 well, visit ```http://quarkus-app.example.com:8080/swagger-ui```, _but check out the status of kubernetes resources by writing `kubectl get resources && kubectl get resources -n ingress-nginx`_
 
-though, you might want to change the relation of entities to your liking, because it wasn't the primary focus
+though, you might want to change the relation of entities to your liking, because it wasn't the primary focus. Also you may see its image in Docker Hub by searching pyrodocker1/quarkus-app
