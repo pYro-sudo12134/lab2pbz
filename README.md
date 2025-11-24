@@ -27,7 +27,7 @@ Basically a CRUD app, that is for managing the company product workflow.
 
 ## How to launch
 ```shell
-waypoint up
+waypoint up # or `waypoint init` first, if you want to check its validity
 ```
 but remeber to write in ```hosts``` file the configuration of the app like ```<ip-of-the-ingress> quarkus-app.example.com```
 
